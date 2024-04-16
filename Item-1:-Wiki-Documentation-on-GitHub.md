@@ -1,4 +1,12 @@
 # ITEM 1.A Team
+### Jared Ferriols
+
+### Thien An Nguyen
+
+### Daniel Ortega
+
+### Nickolys Souza
+
 
 # ITEM 1.B Updated Design Document
  
