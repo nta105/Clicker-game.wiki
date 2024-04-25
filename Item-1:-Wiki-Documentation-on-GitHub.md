@@ -6,6 +6,7 @@
 ### Daniel Ortega
 
 ### Nickolys Souza
+Responsible for the customization and Collection Tab.
 
 
 # ITEM 1.B Updated Design Document
