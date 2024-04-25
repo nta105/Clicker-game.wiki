@@ -26,3 +26,9 @@ https://youtu.be/o_K5YkMdfAU
 ## ITEM 1.F.1 App Testing 
 
 ## ITEM 1.F.2 Database Testing
+
+# ITEM 1.G: System Level Testing
+
+## ITEM 1.G.1 App Testing
+
+## ITEM 1.G.2 Database Testing
