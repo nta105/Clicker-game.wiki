@@ -3,7 +3,7 @@
 Jared was responsible for the clicking and level progression tab. The clicking tab is used partly for sound effects when an enemy is clicked on to maintain maximum engagement of the user. The level progression tab is required for recording the user's progress.
 
 ### Thien An Nguyen
-Responsible for the login screen and initial firebase setup.
+Responsible for the login screen and initial firebase setup. Posted the JavaDoc for the page.
 
 ### Daniel Ortega
 Responsible for getting various bits of data to save to the firebase as well as make the enemies spawn on the clicking tab.
