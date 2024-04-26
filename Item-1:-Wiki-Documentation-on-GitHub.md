@@ -20,6 +20,8 @@ In terms of the overall completion of the app from the design we presented durin
 
 # ITEM 1.D CODE Design: UML Class Hierarchy Diagram
 ![image](https://github.com/nta105/CS401-group/assets/142674441/c80e283e-3cc5-40ab-81b2-65d534d06cfc)
+![image](https://github.com/nta105/CS401-group/assets/142674441/4ec3a2e5-989c-4ff3-9865-9ac102028347)
+
 
 
 # ITEM 1.E: JUnit Test Cases
@@ -27,6 +29,8 @@ In terms of the overall completion of the app from the design we presented durin
 # ITEM 1.F Issues Tracking Screen Shots + Presence on GitHub
 ![image](https://github.com/nta105/CS401-group/assets/142674441/46a4c206-8345-42aa-9b7b-5e6ef769e597)
 ![image](https://github.com/nta105/CS401-group/assets/142674441/e77051de-a20e-4143-8131-d69bc8a2d537)
+![image](https://github.com/nta105/CS401-group/assets/142674441/35cf3926-6237-4e19-a933-b4830dec4b20)
+![image](https://github.com/nta105/CS401-group/assets/142674441/b9b0e18a-7285-4e82-94cb-246630c88853)
 
 
 https://youtu.be/o_K5YkMdfAU
