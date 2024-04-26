@@ -33,6 +33,8 @@ In terms of the overall completion of the app from the design we presented durin
 
 # ITEM 1.E: JUnit Test Cases
 ![image](https://github.com/nta105/CS401-group/assets/142674441/b582365c-e176-44c3-a258-c4ab852d7578)
+![image](https://github.com/nta105/CS401-group/assets/142674441/49424504-8f5b-43be-9f5e-6ae41f696f9f)
+
 
 
 # ITEM 1.F Issues Tracking Screen Shots + Presence on GitHub
