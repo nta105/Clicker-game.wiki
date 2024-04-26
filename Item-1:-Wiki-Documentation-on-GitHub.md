@@ -40,6 +40,8 @@ In terms of the overall completion of the app from the design we presented durin
 # ITEM 1.F Issues Tracking Screen Shots + Presence on GitHub
 ![image](https://github.com/nta105/CS401-group/assets/142674441/46a4c206-8345-42aa-9b7b-5e6ef769e597)
 ![image](https://github.com/nta105/CS401-group/assets/142674441/e77051de-a20e-4143-8131-d69bc8a2d537)
+![image](https://github.com/nta105/CS401-group/assets/142674441/743b6298-964b-4f45-8893-4ef3e78e5a19)
+
 
 https://youtu.be/o_K5YkMdfAU
 
