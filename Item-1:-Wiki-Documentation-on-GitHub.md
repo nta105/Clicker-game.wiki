@@ -1,5 +1,6 @@
 # ITEM 1.A Team
 ### Jared Ferriols
+Jared was responsible for the clicking and level progression tab. The application requires sound effects when an enemy is clicked on for maximum engagement of the user. The level progression tab is required for recording the user's progress, while also allowing the user to unlock more unique enemy widgets when advancing to higher levels.
 
 ### Thien An Nguyen
 
