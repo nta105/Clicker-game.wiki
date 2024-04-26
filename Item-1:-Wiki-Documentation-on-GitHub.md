@@ -19,6 +19,8 @@ From the initial design document, we have made a few changes those namely includ
 In terms of the overall completion of the app from the design we presented during the original design document we achieved roughly 85% of what we set out to do with a further 10% that was not quite as described but still exists within the final program in some form. Diving into that 10% there are a few small things such as menu layouts that have been changed as well as less overall button on the page you first see when opening the app to make it easier for user navigation to start a game. One of the biggest things in that 5% that we did not get to is progression, the progression system got scrapped late into development when we realized that making more important features took longer than we thought. We instead just have a smaller number of options available at all times. The other systems we talked about where completed, and those include the ability to customize a virus, giving it a name and color, and the ability to see how many of them you have created in the past. There are multiple enemies that appear on the clicking tab and stats are saved per user and between runs of the program. 
 
 # ITEM 1.D CODE Design: UML Class Hierarchy Diagram
+![image](https://github.com/nta105/CS401-group/assets/142674441/c80e283e-3cc5-40ab-81b2-65d534d06cfc)
+
 
 # ITEM 1.E: JUnit Test Cases
 
