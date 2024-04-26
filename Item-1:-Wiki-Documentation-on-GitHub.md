@@ -33,7 +33,21 @@ https://youtu.be/o_K5YkMdfAU
 # ITEM 1.G: System Level Testing
 
 ## ITEM 1.G.1 App Testing
+![image](https://github.com/nta105/CS401-group/assets/142674441/ba8373b2-8d6f-443a-92f5-4a7d5292ed4f)
+![image](https://github.com/nta105/CS401-group/assets/142674441/2afa17bf-d28f-4f4d-ae0b-9d9ea081dd5c)
+![image](https://github.com/nta105/CS401-group/assets/142674441/709e3b24-8ff3-4548-a5c3-32af9b162bde)
+![image](https://github.com/nta105/CS401-group/assets/142674441/05d773d9-71bb-4d1b-a123-dd3222ba49ca)
+![image](https://github.com/nta105/CS401-group/assets/142674441/50c6ffe1-c5bc-46c0-8c33-a4d095cfbfa1)
+![image](https://github.com/nta105/CS401-group/assets/142674441/21d56178-ad9b-45fb-aec5-512659f7e4d5)
+![image](https://github.com/nta105/CS401-group/assets/142674441/b1908bba-2366-4fae-8e49-1d9ee3d9acbd)
+![image](https://github.com/nta105/CS401-group/assets/142674441/d772e7f2-e71e-4fde-b3e1-5076cdb9ad69)
+![image](https://github.com/nta105/CS401-group/assets/142674441/e3dae44a-d87d-47cc-b7ee-c70dc645c305)
+![image](https://github.com/nta105/CS401-group/assets/142674441/169a3e34-7d77-438e-832d-f00f6dcfc3fe)
+![image](https://github.com/nta105/CS401-group/assets/142674441/17171a39-f44b-4d62-8a5a-2b4f6d8fe95c)
+
 
 ## ITEM 1.G.2 Database Testing
-
-
+![image](https://github.com/nta105/CS401-group/assets/142674441/c2329acf-cabe-41e1-85ea-a98176c7b803)
+![image](https://github.com/nta105/CS401-group/assets/142674441/a89a6bef-8688-411f-a0a2-62dfb756cf09)
+![image](https://github.com/nta105/CS401-group/assets/142674441/b5713249-180c-4cbc-a876-31e4a8eb8ac2)
+![image](https://github.com/nta105/CS401-group/assets/142674441/3f49b4d2-b13a-40e6-8a43-6d4cbdf0fe3d)
