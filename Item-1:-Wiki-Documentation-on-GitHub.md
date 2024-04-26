@@ -34,3 +34,8 @@ https://youtu.be/o_K5YkMdfAU
 ## ITEM 1.G.1 App Testing
 
 ## ITEM 1.G.2 Database Testing
+
+# ITEM 2:
+
+Link for Javadoc: https://nta105.github.io/CS401-group/
+
