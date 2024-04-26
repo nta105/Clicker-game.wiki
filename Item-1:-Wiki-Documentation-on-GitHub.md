@@ -13,7 +13,12 @@ Responsible for the customization and Collection Tab.
 
 
 # ITEM 1.B Updated Design Document
-From the initial design document, we have made a few changes those namely include, absents of a form of progression and 
+Changes to Highlight:
+1. The Initial Loading Menu now has a single button rather than two, with those two buttons now being on a second dedicated login page. This login page is reached by clicking the single button on the homepage.
+2. All customization options are available from the beginning due to the difficulty associated with making the buttons unusable before they are unlocked.
+3. There is not a prompt to create your first virus to begin with as enemies will always spawn to give something to do other than customization. 
+4. Enemies now move around when clicked rather than disappearing, their movement however is still random.
+5. Stats are tracked but not visible to the user. 
  
 # ITEM 1.C Completion Discussion 
 In terms of the overall completion of the app from the design we presented during the original design document we achieved roughly 85% of what we set out to do with a further 10% that was not quite as described but still exists within the final program in some form. Diving into that 10% there are a few small things such as menu layouts that have been changed as well as less overall button on the page you first see when opening the app to make it easier for user navigation to start a game. One of the biggest things in that 5% that we did not get to is progression, the progression system got scrapped late into development when we realized that making more important features took longer than we thought. We instead just have a smaller number of options available at all times. The other systems we talked about where completed, and those include the ability to customize a virus, giving it a name and color, and the ability to see how many of them you have created in the past. There are multiple enemies that appear on the clicking tab and stats are saved per user and between runs of the program. 
