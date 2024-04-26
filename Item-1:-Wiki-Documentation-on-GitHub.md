@@ -1,6 +1,6 @@
 # ITEM 1.A Team
 ### Jared Ferriols
-Jared was responsible for the clicking and level progression tab. The clicking tab is used partly for sound effects when an enemy is clicked on to maintain maximum engagement of the user. The level progression tab is required for recording the user's progress, while also allowing the user to unlock more unique enemy widgets when advancing to higher levels.
+Jared was responsible for the clicking and level progression tab. The clicking tab is used partly for sound effects when an enemy is clicked on to maintain maximum engagement of the user. The level progression tab is required for recording the user's progress.
 
 ### Thien An Nguyen
 
@@ -11,6 +11,7 @@ Responsible for the customization and Collection Tab.
 
 
 # ITEM 1.B Updated Design Document
+From the initial design document, we have made a few changes those namely include, absents of a form of progression and 
  
 # ITEM 1.C Completion Discussion 
 In terms of the overall completion of the app from the design we presented during the original design document we achieved roughly 85% of what we set out to do with a further 10% that was not quite as described but still exists within the final program in some form. Diving into that 10% there are a few small things such as menu layouts that have been changed as well as less overall button on the page you first see when opening the app to make it easier for user navigation to start a game. One of the biggest things in that 5% that we did not get to is progression, the progression system got scrapped late into development when we realized that making more important features took longer than we thought. We instead just have a smaller number of options available at all times. The other systems we talked about where completed, and those include the ability to customize a virus, giving it a name and color, and the ability to see how many of them you have created in the past. There are multiple enemies that appear on the clicking tab and stats are saved per user and between runs of the program. 
