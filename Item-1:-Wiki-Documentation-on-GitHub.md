@@ -3,7 +3,7 @@
 Jared was responsible for the clicking and level progression tab. The clicking tab allows the user to interact with the enemies. The level progression tab is required for recording the user's progress.
 
 ### Thien An Nguyen
-Responsible for the login screen and initial firebase setup. Posted the JavaDoc for the page.
+Responsible for homepage screen, the login screen and initial firebase setup. Posted the JavaDoc for the page.
 
 ### Daniel Ortega
 Responsible for getting various bits of data to save to the firebase as well as make the enemies spawn on the clicking tab.
